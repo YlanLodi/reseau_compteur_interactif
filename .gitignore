@@ -1,0 +1,8 @@
+# Word
+*.docx
+
+#python + env vscode
+venv/
+
+__pycache__/
+*.pyc
